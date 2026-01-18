@@ -1,0 +1,176 @@
+
+
+
+
+.footer{
+    padding: 60px 0;
+    background-color: black;
+}
+
+
+
+.footer-first-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 167.08px;
+}
+
+
+
+.footer-first-row-logo{
+
+}
+
+
+
+.footer-first-row-info{
+    display: flex;
+    column-gap: 106px;
+    color: gray;
+}
+
+
+
+.links{
+    display: flex;
+    flex-direction: column;
+    row-gap: 18px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+   
+}
+
+
+.links h1 a{
+     color: gray;
+}
+
+
+
+
+
+
+.numbers-and-email{
+    display: flex;
+    flex-direction: column;
+    row-gap: 18px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+
+}
+
+
+
+.socials{
+    display: flex;
+    column-gap: 16px;
+}
+
+
+
+.footer-second-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+
+
+
+.footer-second-row-first-column p{
+    margin-bottom: 30px;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 100%;
+    color: gray;
+}
+
+
+
+
+
+.input{
+    position: relative;
+    width: 338px;
+    padding: 0 0 20px 0;
+    border-bottom: 1px solid gray;
+}
+
+.input img{
+    position: absolute;
+    top: 6px;
+    right: 0;
+    z-index: 9;
+}
+
+
+
+input{
+    width: 86%;
+    color: white;
+}
+
+
+
+
+.footer-second-row-second-column{
+    display: flex;
+    column-gap: 20px;
+    color: gray;
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+}
+
+
+.footer-second-row-second-column h3 a{
+    text-decoration:underline ;
+    color: gray;
+}
+
+
+
+@media(max-width:780px){
+    .footer-second-row{
+        flex-wrap: wrap;
+        row-gap: 50px;
+    }
+
+
+}
+
+
+
+@media(max-width:600px){
+    .footer-first-row{
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+
+
+    .footer-first-row-info{
+        flex-direction: column;
+        row-gap: 30px;
+        margin-bottom: 20px;
+    }
+
+}
+
+
+@media(max-width:360px){
+    .input{
+        width: 325px;
+    }
+
+}
+
+
+@media(max-width:348px){
+    .input{
+        width: 310px;
+    }
+}

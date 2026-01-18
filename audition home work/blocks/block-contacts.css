@@ -1,0 +1,79 @@
+
+
+
+
+.block-contacts{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 180px;
+}
+
+
+
+.contacts{
+
+    padding-bottom: 185px;
+
+}
+
+
+.contacts-title{
+    margin-bottom:120px;
+    font-size: 54px;
+    font-weight: 600;
+    line-height: 100%;
+    color: black;
+}
+
+
+
+form{
+
+
+}
+
+
+.name{
+    margin-bottom: 24px;
+
+    width: 378px;
+    height: 36px;
+    border-bottom: 1px solid gray;
+}
+
+.email{
+    margin-bottom: 24px;
+
+    width: 378px;
+    height: 36px;
+    border-bottom: 1px solid gray;
+}
+
+
+.phone{
+    margin-bottom: 60px;
+
+    width: 378px;
+    height: 36px;
+    border-bottom: 1px solid gray;
+}
+
+input{
+
+}
+
+
+.contacts-img{
+    width: 577px;
+    height: 623px;
+
+}
+
+
+
+@media(max-width:683px){
+    .block-contacts{
+        flex-wrap: wrap;
+        height: auto;
+    }
+}

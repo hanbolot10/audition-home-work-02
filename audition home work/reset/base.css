@@ -1,0 +1,53 @@
+
+
+body{
+     font-family: "Roboto", sans-serif;
+}
+
+
+
+
+
+.container{
+    max-width: 1173.63px;
+    margin: 0 135px;
+}
+
+
+
+.btn{
+    width: 99px;
+    height: 38px;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    background-color: black;
+    cursor: pointer;
+}
+
+
+
+@media(max-width:1115px){
+    .container{
+          margin: 0 20px 0 20px;
+      }
+
+}
+
+
+
+@media(max-width:660px){
+    .btn{
+        width: 99px;
+        height: 38px;
+    }
+}
+
+
+@media(max-width:344px){
+    .btn{
+        width: 70px;
+        height: 38px;
+    }
+}
